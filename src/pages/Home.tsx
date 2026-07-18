@@ -26,20 +26,16 @@ export default function Home() {
   return (
     <>
       <PageHero
-        eyebrow="Kona, Hawai'i · Est. Big Island"
+        eyebrow="Holualoa, Hawai'i · Est. 2007"
         title={
           <>
-            <span className="block">Kona-Grown.</span>
-            <span className="block italic font-medium">Mill-Roasted.</span>
-            <span className="block">
-              On the{" "}
-              <span className="italic font-medium text-[#a3623a]">
-                Big Island.
-              </span>
+            <span className="block">100%</span>
+            <span className="block italic font-medium text-[#a3623a]">
+              Kona Coffee.
             </span>
           </>
         }
-        subtitle="A regenerative Kona coffee farm and on-site mill in the hills of the Big Island. Grown by our family. Milled by hand. Roasted small-batch."
+        subtitle="A family-run coffee farm and on-site mill in Holualoa, off the Kona coast. 100% Kona Coffee — the real trademark. Grown by our family. Milled by hand. Roasted small-batch."
         image="/images/hero-home.jpg"
         imageAlt="Warm cups of coffee resting among tropical greenery"
         height="full"

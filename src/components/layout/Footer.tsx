@@ -17,7 +17,7 @@ export default function Footer() {
           <div className="md:col-span-6 lg:col-span-5">
             <Wordmark size="lg" />
             <p className="mt-6 text-[#f0ebe0]/60 text-base max-w-sm leading-relaxed">
-              Made in Waimea, Hawai&apos;i. Grown, milled, and roasted on the Big
+              Made in Holualoa, Hawai&apos;i. Grown, milled, and roasted on the Big
               Island.
             </p>
             <p className="mt-6 font-hand text-[#a3623a] text-2xl md:text-3xl leading-tight">
